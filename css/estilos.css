@@ -1,0 +1,15 @@
+.flexContainer {
+    display: flex;
+    justify-content: center;
+    color: white;
+    padding: 10px;
+}
+
+p{
+    padding: 10px;
+}
+
+.flexContainer2 {
+    display: flex;
+    justify-content: center;
+}
